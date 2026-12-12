@@ -1,16 +1,17 @@
-# noti
+# Flutter Local Notifications Demo
 
-A new Flutter project.
+A compact **Flutter** app showing how to schedule and display local notifications on Android/iOS with `flutter_local_notifications` and `awesome_notifications`.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
 
-This project is a starting point for a Flutter application.
+## What it demonstrates
+- Initialising notification channels and requesting permission
+- Showing an instant notification from a button
+- Notification details per platform (`AndroidNotificationDetails`, Darwin settings)
+- Comparison of two popular notification packages in one codebase
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run
+```bash
+flutter pub get
+flutter run
+```
